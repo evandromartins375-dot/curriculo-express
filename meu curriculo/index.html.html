@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Currículo Express</title>
 <style>
-*{box-sizing:border-box;font-family:'Segoe UI',sans-serif}body{background:#f0f2f5;margin:0;padding:20px;color:#333}.container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}@media(max-width:768px){.container{grid-template-columns:1fr}}.card{background:#fff;padding:25px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.08)}h1{margin-top:0;color:#1a73e8;font-size:22px}label{display:block;font-weight:600;margin-top:10px;font-size:14px}input[type="text"],textarea,select{width:100%;padding:9px;margin-top:4px;border:1px solid #ccc;border-radius:6px;font-size:14px}textarea{resize:vertical;height:70px}.foto-controls,.check-box-area{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;background:#f8f9fa;padding:8px;border-radius:6px;border:1px solid #e0e0e0}.foto-controls select{width:auto;margin:0;padding:5px;display:none}.btn-remove{background:#dc3545;color:#fff;border:none;padding:6px 10px;font-size:12px;border-radius:4px;cursor:pointer;display:none}.check-box-area input{width:17px;height:17px}.check-box-area label{margin:0}.btn{background:#1a73e8;color:#fff;border:none;padding:13px;font-size:15px;font-weight:700;border-radius:6px;cursor:pointer;width:100%;margin-top:14px}.btn-pay{background:#00a650}#curriculo-box{position:relative;background:#fff;padding:35px;border:1px solid #ddd;min-height:630px;overflow:hidden;display:flex;flex-direction:column}#curriculo-box,#curriculo-box *{font-family:var(--cv-font,'Segoe UI',sans-serif)}.watermark{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-35deg);font-size:40px;font-weight:700;color:rgba(220,53,69,.18);pointer-events:none;white-space:nowrap;font-family:'Segoe UI',sans-serif!important}.cv-header{display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:2px solid #222;padding-bottom:14px;margin-bottom:18px}.cv-header.foto-direita{flex-direction:row-reverse}.cv-header-info{flex:1}#cv-foto-preview{width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid #1a73e8;display:none;flex-shrink:0}.cv-name{font-size:24px;font-weight:700;text-transform:uppercase;color:#111;margin:0}.cv-role{font-size:15px;color:#1a73e8;font-weight:600;margin:4px 0}.cv-contact{font-size:13px;color:#555}.cv-section-title{font-size:14px;font-weight:700;text-transform:uppercase;color:#111;border-bottom:1px solid #ccc;padding-bottom:2px;margin:14px 0 6px}.cv-text{font-size:14px;line-height:1.45;white-space:pre-line;color:#333}.cv-footer-sign{display:none;margin-top:auto;padding-top:35px}.cv-date-text{font-size:13px;color:#333;margin-bottom:35px;text-align:left}.cv-sign-line{width:250px;border-top:1px solid #111;margin:0 auto;padding-top:4px;font-size:13px;font-weight:600;color:#111;text-align:center}.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);justify-content:center;align-items:center;z-index:1000;padding:15px}.modal-content{background:#fff;padding:25px;border-radius:10px;max-width:380px;width:100%;text-align:center}.pix-code{background:#f4f4f4;padding:8px;border:1px dashed #999;font-size:11px;word-break:break-all;margin:10px 0;max-height:60px;overflow-y:auto}@page{size:A4 portrait;margin:0}@media print{body{background:#fff;margin:0;padding:0}.container{display:block;max-width:100%}.card:first-child,.card>strong,.modal,.watermark{display:none!important}.card{box-shadow:none;padding:0;border:none}#curriculo-box{border:none;padding:18mm 15mm;min-height:297mm;width:100%}}
+*{box-sizing:border-box;font-family:'Segoe UI',sans-serif}body{background:#f0f2f5;margin:0;padding:20px;color:#333}.container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}@media(max-width:768px){.container{grid-template-columns:1fr}}.card{background:#fff;padding:25px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.08)}h1{margin-top:0;color:#1a73e8;font-size:22px}label{display:block;font-weight:600;margin-top:10px;font-size:14px}input[type="text"],textarea,select{width:100%;padding:9px;margin-top:4px;border:1px solid #ccc;border-radius:6px;font-size:14px}textarea{resize:vertical;height:70px}.foto-controls,.check-box-area{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;background:#f8f9fa;padding:8px;border-radius:6px;border:1px solid #e0e0e0}.foto-controls select{width:auto;margin:0;padding:5px;display:none}.btn-remove{background:#dc3545;color:#fff;border:none;padding:6px 10px;font-size:12px;border-radius:4px;cursor:pointer;display:none}.check-box-area input{width:17px;height:17px}.check-box-area label{margin:0}.btn{background:#1a73e8;color:#fff;border:none;padding:13px;font-size:15px;font-weight:700;border-radius:6px;cursor:pointer;width:100%;margin-top:10px}.btn-pay{background:#00a650}#curriculo-box{position:relative;background:#fff;padding:35px;border:1px solid #ddd;min-height:630px;overflow:hidden;display:flex;flex-direction:column}#curriculo-box,#curriculo-box *{font-family:var(--cv-font,'Segoe UI',sans-serif)}.watermark{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-35deg);font-size:40px;font-weight:700;color:rgba(220,53,69,.18);pointer-events:none;white-space:nowrap;font-family:'Segoe UI',sans-serif!important}.cv-header{display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:2px solid #222;padding-bottom:14px;margin-bottom:18px}.cv-header.foto-direita{flex-direction:row-reverse}.cv-header-info{flex:1}#cv-foto-preview{width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid #1a73e8;display:none;flex-shrink:0}.cv-name{font-size:24px;font-weight:700;text-transform:uppercase;color:#111;margin:0}.cv-role{font-size:15px;color:#1a73e8;font-weight:600;margin:4px 0}.cv-contact{font-size:13px;color:#555}.cv-section-title{font-size:14px;font-weight:700;text-transform:uppercase;color:#111;border-bottom:1px solid #ccc;padding-bottom:2px;margin:14px 0 6px}.cv-text{font-size:14px;line-height:1.45;white-space:pre-line;color:#333}.cv-footer-sign{display:none;margin-top:auto;padding-top:35px}.cv-date-text{font-size:13px;color:#333;margin-bottom:35px;text-align:left}.cv-sign-line{width:250px;border-top:1px solid #111;margin:0 auto;padding-top:4px;font-size:13px;font-weight:600;color:#111;text-align:center}.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);justify-content:center;align-items:center;z-index:1000;padding:15px}.modal-content{background:#fff;padding:25px;border-radius:10px;max-width:380px;width:100%;text-align:center}.pix-code{background:#f4f4f4;padding:8px;border:1px dashed #999;font-size:11px;word-break:break-all;margin:10px 0;max-height:60px;overflow-y:auto}@page{size:A4 portrait;margin:0}@media print{body{background:#fff;margin:0;padding:0}.container{display:block;max-width:100%}.card:first-child,.card>strong,.modal,.watermark{display:none!important}.card{box-shadow:none;padding:0;border:none}#curriculo-box{border:none;padding:18mm 15mm;min-height:297mm;width:100%}}
 </style>
 </head>
 <body>
@@ -47,14 +47,18 @@
 <img id="qr-img" style="width:180px;height:180px;display:none;margin:0 auto" alt="QR Code">
 <div class="pix-code" id="pix-copia" style="display:none"></div>
 <button type="button" class="btn" style="background:#555;display:none" id="btn-copiar">Copiar Código Pix</button>
+<button type="button" class="btn btn-pay" style="display:none" id="btn-verificar">Já paguei (Liberar PDF)</button>
 <p style="font-size:12px;color:#888;margin-top:12px;cursor:pointer" id="btn-fechar">Cancelar</p>
 </div>
 </div>
 <script>
 const g=id=>document.getElementById(id),api='/.netlify/functions/pix',campos=[['nome','cv-nome','SEU NOME COMPLETO'],['cargo','cv-cargo','Cargo Desejado'],['contato','cv-contato','(00) 00000-0000 | Sua Cidade - UF'],['resumo','cv-resumo','Seu resumo aparecerá aqui...'],['experiencia','cv-experiencia','Suas experiências aparecerão aqui...'],['formacao','cv-formacao','Sua escolaridade aparecerão aqui...'],['habilidades','cv-habilidades','Suas habilidades aparecerão aqui...'],['local-data','cv-data-preview','Cidade - UF, ____ de ______________ de 2026']];
-let ativo=false;
+let ativo=false,pagamentoId=null;
 function req(m,u,cb){const x=new XMLHttpRequest();x.open(m,u,true);x.onload=()=>x.status===200?cb(null,JSON.parse(x.responseText)):cb(1);x.onerror=()=>cb(1);x.send();}
-function checar(id){if(!ativo)return;req('GET',api+'?id='+id,(e,s)=>{if(!e&&s.status==='approved'){ativo=false;g('modal-pix').style.display='none';g('marca-dagua').style.display='none';g('btn-gerar-pix').textContent='Baixar PDF Limpo (Pago)';g('btn-gerar-pix').onclick=()=>window.print();window.print();}else if(ativo){setTimeout(()=>checar(id),3000);}});}
+function liberar(){ativo=false;g('modal-pix').style.display='none';g('marca-dagua').style.display='none';g('btn-gerar-pix').textContent='Salvar PDF Agora (Pago)';g('btn-gerar-pix').onclick=()=>{window.print();setTimeout(retravar,3000);};window.print();}
+function retravar(){g('marca-dagua').style.display='block';g('btn-gerar-pix').textContent='Baixar Currículo Limpo (R$ 2,90)';g('btn-gerar-pix').onclick=iniciarPix;}
+function checar(manual){if(!pagamentoId)return;if(manual)g('status-pix').textContent='Consultando banco...';req('GET',api+'?id='+pagamentoId+'&t='+Date.now(),(e,s)=>{if(!e&&s.status==='approved'){liberar();}else{if(manual)g('status-pix').textContent='Pagamento ainda nao confirmado. Aguarde 5s e tente novamente.';if(ativo)setTimeout(()=>checar(false),3000);}});}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ativo&&pagamentoId)checar(false);});
 g('seletor-fonte').onchange=e=>g('curriculo-box').style.setProperty('--cv-font',e.target.value);
 campos.forEach(([i,o,p])=>g(i).oninput=e=>{const v=e.target.value.trim()||p;g(o).textContent=v;if(i==='nome')g('cv-nome-assinatura').textContent=v.toUpperCase()});
 g('foto-input').onchange=e=>{const f=e.target.files[0];if(f){const r=new FileReader();r.onload=ev=>{g('cv-foto-preview').src=ev.target.result;g('cv-foto-preview').style.display='block';g('btn-remover-foto').style.display='inline-block';g('foto-lado').style.display='inline-block'};r.readAsDataURL(f)}};
@@ -63,21 +67,26 @@ g('btn-remover-foto').onclick=()=>{g('foto-input').value='';g('cv-foto-preview')
 g('check-assinatura').onchange=e=>{const a=e.target.checked?'block':'none';g('campo-data-box').style.display=a;g('cv-assinatura-box').style.display=a};
 g('btn-fechar').onclick=()=>{g('modal-pix').style.display='none';ativo=false};
 g('btn-copiar').onclick=()=>{navigator.clipboard.writeText(g('pix-copia').textContent);alert('Pix copiado!')};
+g('btn-verificar').onclick=()=>checar(true);
 function iniciarPix(){
   g('modal-pix').style.display='flex';
+  g('qr-img').style.display='none';
+  g('pix-copia').style.display='none';
+  g('btn-copiar').style.display='none';
+  g('btn-verificar').style.display='none';
   g('status-pix').textContent='Gerando QR Code...';
   req('POST',api,function(e,d){
-    if(e){g('status-pix').textContent='Detalhe: Erro de conexao com pix.js';return;}
-    if(!d){g('status-pix').textContent='Detalhe: Sem resposta do servidor';return;}
-    if(!d.qr_code){g('status-pix').textContent='Detalhe: '+(d.error||'Token invalido');return;}
+    if(e||!d||!d.qr_code){g('status-pix').textContent='Detalhe: '+(d&&d.error?d.error:'Erro ao gerar Pix');return;}
+    pagamentoId=d.id;
     g('qr-img').src='data:image/png;base64,'+d.qr_code_base64;
     g('qr-img').style.display='block';
     g('pix-copia').textContent=d.qr_code;
     g('pix-copia').style.display='block';
     g('btn-copiar').style.display='block';
-    g('status-pix').textContent='Aguardando pagamento...';
+    g('btn-verificar').style.display='block';
+    g('status-pix').textContent='Pague o Pix e volte aqui para liberar!';
     ativo=true;
-    setTimeout(function(){checar(d.id);},3000);
+    setTimeout(function(){checar(false);},3000);
   });
 }
 g('btn-gerar-pix').onclick=iniciarPix;

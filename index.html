@@ -26,7 +26,6 @@
 <div class="check-box-area"><input type="checkbox" id="check-assinatura"><label for="check-assinatura">Incluir assinatura e data</label></div>
 <div id="campo-data-box" style="display:none"><label>Local e Data</label><input type="text" id="local-data" placeholder="Ex: Santana - AP, 22 de dezembro de 2026"></div>
 <button type="button" class="btn btn-pay" id="btn-gerar-pix">Baixar Currículo Limpo (R$ 2,90)</button>
-<button type="button" class="btn" style="background:#555;display:none" id="btn-novo-cv">Fazer Outro Currículo</button>
 </div>
 <div class="card">
 <strong>Prévia do Documento</strong>
@@ -56,9 +55,15 @@
 const g=id=>document.getElementById(id),api='/.netlify/functions/pix',campos=[['nome','cv-nome','SEU NOME COMPLETO'],['cargo','cv-cargo','Cargo Desejado'],['contato','cv-contato','(00) 00000-0000 | Sua Cidade - UF'],['resumo','cv-resumo','Seu resumo aparecerá aqui...'],['experiencia','cv-experiencia','Suas experiências aparecerão aqui...'],['formacao','cv-formacao','Sua escolaridade aparecerão aqui...'],['habilidades','cv-habilidades','Suas habilidades aparecerão aqui...'],['local-data','cv-data-preview','Cidade - UF, ____ de ______________ de 2026']];
 let ativo=false,pagamentoId=null;
 function req(m,u,cb){const x=new XMLHttpRequest();x.open(m,u,true);x.onload=()=>x.status===200?cb(null,JSON.parse(x.responseText)):cb(1);x.onerror=()=>cb(1);x.send();}
-function travarCampos(bloquear){document.querySelectorAll('#form-card input, #form-card textarea, #form-card select').forEach(el=>el.disabled=bloquear);g('btn-remover-foto').style.display=bloquear?'none':(g('cv-foto-preview').src.startsWith('data:')?'inline-block':'none');}
-function liberar(){ativo=false;g('modal-pix').style.display='none';g('marca-dagua').style.display='none';travarCampos(true);g('btn-gerar-pix').textContent='Salvar PDF Agora (Pago)';g('btn-gerar-pix').onclick=()=>window.print();g('btn-novo-cv').style.display='block';window.print();}
-g('btn-novo-cv').onclick=()=>location.reload();
+function liberar(){
+  ativo=false;
+  g('modal-pix').style.display='none';
+  g('marca-dagua').style.display='none';
+  document.querySelectorAll('#form-card input, #form-card textarea, #form-card select, #form-card button').forEach(el=>el.disabled=true);
+  window.onafterprint=()=>location.reload();
+  window.print();
+  setTimeout(()=>location.reload(),4000);
+}
 function checar(manual){if(!pagamentoId)return;if(manual)g('status-pix').textContent='Consultando banco...';req('GET',api+'?id='+pagamentoId+'&t='+Date.now(),(e,s)=>{if(!e&&s.status==='approved'){liberar();}else{if(manual)g('status-pix').textContent='Pagamento ainda nao confirmado. Aguarde 5s e tente novamente.';if(ativo)setTimeout(()=>checar(false),3000);}});}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ativo&&pagamentoId)checar(false);});
 g('seletor-fonte').onchange=e=>g('curriculo-box').style.setProperty('--cv-font',e.target.value);
